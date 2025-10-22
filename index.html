@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MCQs on Respiratory Disorders</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🫁</text></svg>">
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>MCQs on Respiratory Disorders</h1>
+    <select id="sectionSelect">
+      <option value="all">All Sections</option>
+      <option value="drugs">Respiratory Drugs</option>
+      <option value="Normal values">Lab Normal Values</option>
+      <option value="physiology">Physiology & Anatomy</option>
+      <option value="pathology">Respiratory Pathology</option>
+      <option value="investigations">Investigations & Diagnosis</option>
+      <option value="tb">Tuberculosis</option>
+      <option value="copd_asthma">COPD & Asthma</option>
+      <option value="pneumonia">Pneumonia & Lung Infections</option>
+      <option value="pleura">Pleural Diseases</option>
+      <option value="cancer">Lung Cancer & Tumors</option>
+      <option value="terminology">Terminologies</option>
+      <option value="reverse">Terminologies 1</option>
+    </select>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <div id="quiz-container">
+      <div class="progress-container">
+        <div id="progress-text">Loading...</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div id="question"></div>
+      <div id="options"></div>
+      <div id="explanation"></div>
+      <div class="nav-buttons">
+        <button id="prevBtn" disabled>Previous</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p></strong></p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
